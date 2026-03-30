@@ -5,14 +5,14 @@ Este repositorio contiene algunas reflexiones alrededor del concepto "deuda téc
 -------- 
 
 ### ¿Qué es?
-La deuda técnica es el coste y los intereses a pagar por hacer mal las cosas. Es el sobresfuerzo a pagar cuando trabajamos con un producto de software de baja calidad.
+La deuda técnica es el coste y los intereses a pagar por hacer mal las cosas. Es el sobreesfuerzo a pagar cuando trabajamos con un producto de software de baja calidad.
 
-Una deuda técnica elevada, es un claro riesgo de negocio.
+Una deuda técnica elevada es un claro riesgo de negocio.
 
 ![Technical debt - @vincentdnl](assets/technical-debt.webp)
 
 ### ¿Por qué la terminología no es adecuada?
-Debemos de tener en cuenta que la deuda técnica, no es precisamente "técnica". En realidad una terminología más adecuada sería "deuda de producto".
+Debemos tener en cuenta que la deuda técnica, no es precisamente "técnica". En realidad, una terminología más adecuada sería "deuda de producto".
 
 Es importante que el equipo de desarrollo sepa trasladar a la gente de producto y negocio el concepto de deuda técnica de manera adecuada.
 
@@ -35,11 +35,11 @@ La deuda técnica se comporta exactamente como una deuda financiera. No desapare
 Como cualquier otra deuda, alguien va a pagar por ella de manera consciente o inconsciente.
 
 
-Las diferentes maneras de pagar una deuda técnica y/o como esta se manifiesta son:
+Las diferentes maneras de pagar una deuda técnica y/o cómo esta se manifiesta son:
 * Conscientemente se decide invertir tiempo para reducir la deuda técnica. Usualmente: refactorizando el código, revisando la infraestructura, definiendo el producto, desechando código, etc.
-* Aparecen evidentes dificultades para modificar ese código por falta de conocimientos. Ejemplo: nadie sabe como funciona el software, que hace, o como se pone en marcha. O incluso, no encontramos programadores de << INSERTE AQUÍ UNA TECNOLOGÍA O LENGUAJE OBSOLETO >> para contratar.
+* Aparecen evidentes dificultades para modificar ese código por falta de conocimientos. Ejemplo: nadie sabe cómo funciona el software, qué hace, o cómo se pone en marcha. O incluso, no encontramos programadores de << INSERTE AQUÍ UNA TECNOLOGÍA O LENGUAJE OBSOLETO >> para contratar.
 * Pérdida de talento en el equipo. A nadie le gusta trabajar con una base de código horrible. Puede suceder que el equipo decida abandonar el proyecto y/o la empresa por desmotivación y/o estrés.
-* Timmings excesivamente largos al modificar o añadir código (y por tanto sobrecoste de desarrollo). La deuda técnica suele incrementar la complejidad del desarrollo de nuevas funcionalidades, provocando que la entrega de esas funcionalidad se retrase en exceso.
+* Timings excesivamente largos al modificar o añadir código (y por tanto sobrecoste de desarrollo). La deuda técnica suele incrementar la complejidad del desarrollo de nuevas funcionalidades, provocando que la entrega de esas funcionalidades se retrase en exceso.
 * Deuda funcional. Puede suceder que no seamos capaces de implementar alguna funcionalidad que venga definida desde el equipo de producto.
 * Gran cantidad de bugs. Al ponerlo en producción aparecen de manera masiva multitud de bugs que no se conocían. Por ejemplo, teníamos un cliente que sólo utilizaba una sección del software, pero ahora tenemos mil clientes y estos utilizan todos los rincones del software. De repente descubrimos que el software no funciona bien y hay múltiples errores. Peligro: pérdida de clientes y una imagen de marca difícil de reparar.
 * Imposibilidad de escalar. Rendimiento y problemas de infraestructura. Por ejemplo, nuestra aplicación funciona correctamente, pero cuando tiene muchos clientes conectados el servidor se satura. O bien, el sistema funciona correctamente, pero cuando la base de datos crece las consultas comienzan a ralentizarse hasta un punto insostenible.
@@ -56,11 +56,11 @@ Suele ser recomendable pagarla cuanto antes, ya que tiende a aumentar de manera 
 
 Es más costo-eficiente pagar la deuda técnica de aquellas partes del código que mutan frecuentemente.
 
-Debemos valorar el impacto que tiene a nivel de negocio esa deuda técnica, para tomar las decisiones correctas al enfrentarse a ella. Por ejemplo: ¿los costes de desarrollo se han disparado? ¿Puedo sufrir una pérdida de clientes? ¿Un competidor pueden lanzar más funcionalidades en menos tiempo? ¿tengo dificultades para contratar desarrolladores?
+Debemos valorar el impacto que tiene a nivel de negocio esa deuda técnica, para tomar las decisiones correctas al enfrentarse a ella. Por ejemplo: ¿los costes de desarrollo se han disparado? ¿Puedo sufrir una pérdida de clientes? ¿Un competidor puede lanzar más funcionalidades en menos tiempo? ¿Tengo dificultades para contratar desarrolladores?
 
 La deuda técnica se puede medir mediante algunas técnicas/herramientas (por ejemplo: SonarQube). Lo ideal es hacer un seguimiento empírico de su evolución. Es decir, tratar de cuantificar la deuda técnica e ir haciendo un seguimiento de su evolución.
 
-> 🔔 **Un apunte**: No todo es blanco y negro! Hay que tener en cuenta, que casi todos los proyectos tienen algo de deuda técnica. Y no hay ningún problema con ello mientras la deuda técnica sea relativamente baja o esté focalizada en aquellas áreas menos trascendentales o susceptibles a cambio.
+> 🔔 **Un apunte**: ¡No todo es blanco y negro! Hay que tener en cuenta que casi todos los proyectos tienen algo de deuda técnica. Y no hay ningún problema con ello mientras la deuda técnica sea relativamente baja o esté focalizada en aquellas áreas menos trascendentales o susceptibles a cambio.
 La deuda técnica se convierte en un problema cuando su volumen es considerable.
 
 
